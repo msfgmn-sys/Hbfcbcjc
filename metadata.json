@@ -1,0 +1,6 @@
+{
+  "name": "MODY GAMES",
+  "description": "محاكاة قيادة ميكروباص مصري ثلاثية الأبعاد في محافظة الإسماعيلية — Developed by Mohamed Hossam.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
